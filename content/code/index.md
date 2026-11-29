@@ -23,6 +23,10 @@ primary contributor to.
     [GitHub](https://github.com/unitaryfoundation/qldpc-challenge) |
     [Whitepaper](https://unitaryfoundation.github.io/qldpc-challenge/whitepaper.html)
 
+- [hadamards](https://hadamards.com/)  
+    A public board tracking the search for Hadamard and skew-Hadamard matrices, along with counts of Williamson, Good, Best, and G-matrices by order.   
+    [GitHub](https://github.com/vxvware/goethals-seidel-challenge)
+
 - [stabrank](https://unitaryfoundation.github.io/stabrank/)  
   Tools for calculating stabilizer-rank bounds of quantum magic states.    
     [GitHub](https://github.com/unitaryfoundation/stabrank) |

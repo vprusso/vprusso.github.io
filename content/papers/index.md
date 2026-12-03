@@ -58,7 +58,7 @@ title = "papers"
    *F. Labib, D. Nicholaeff, V. Russo, W. J. Zeng*,  
    *arXiv:2604.27824, (2026)*.  
    [PDF](/pdf/ghz_cs.pdf) |
-   [Slides](https://vprusso.github.io/ghz_cs_slides/) |
+   [Slides](https://vrusso.com/ghz_cs_slides/) |
    [Blog](/posts/ghz_cs/) |
    [arXiv](https://arxiv.org/abs/2604.27824) |
    [Software](https://github.com/unitaryfoundation/wigners_friend)
@@ -428,7 +428,7 @@ title = "papers"
    *V. Russo*,  
    *New York City Quantum Computing Meetup, (2020)*.  
    [Link](https://www.youtube.com/watch?v=6R7qSszJwBI) |
-   [Slides](https://vprusso.github.io/toqito_slides/toqito_quatro/docs/) |
+   [Slides](https://vrusso.com/toqito_slides/toqito_quatro/docs/) |
    [Software](https://github.com/vprusso/toqito)
 
 ### Scientific Reports
